@@ -37,7 +37,7 @@ export type PageSections = SectionItem[];
 const baseRotation = -16;
 const innerRotation = 8;
 
-/** TOP: 各ページへの導線カード（表示順はヘッダーと統一: ABOUT → PALANTIR → SHARE PRICE → EARNINGS → CONTRACTS → KARP） */
+/** TOP: 各ページへの導線カード（表示順はヘッダーと統一） */
 export const TOP_SECTIONS: PageSections = [
   {
     id: "about",
@@ -101,6 +101,39 @@ export const TOP_SECTIONS: PageSections = [
     initialRotation: baseRotation,
     innerRotation,
     cardDecorImage: "/paradog/cards/alex_karp_card_001_v2.png",
+  },
+  {
+    id: "research",
+    title: "RESEARCH",
+    subtitle: "Original Research",
+    description: "決算、製品、戦略、そしてKarpの発言。\nぱらどっぐなりに読み解いたことを、図やグラフにまとめています。\n\n一枚でわかる資料も、じっくり読める連作も。気になるテーマからどうぞ。",
+    ctaLabel: "RESEARCH",
+    ctaHref: "/research",
+    initialRotation: baseRotation - 2,
+    innerRotation,
+    cardImage: "/assets/paradog/top/research-guide.png",
+  },
+  {
+    id: "articles",
+    title: "ARTICLES",
+    subtitle: "Insights & Perspectives",
+    description: "画像一枚では語りきれないPalantirの話を、文章で。\n\nニュースの背景や事業の見方、気になったテーマをじっくり掘り下げる場所です。\n解説記事は、ただいま準備中。",
+    ctaLabel: "ARTICLES",
+    ctaHref: "/articles",
+    initialRotation: baseRotation + 2,
+    innerRotation: innerRotation + 2,
+    cardImage: "/assets/paradog/top/articles-painter.png",
+  },
+  {
+    id: "stories",
+    title: "STORIES",
+    subtitle: "People & Palantir",
+    description: "Palantirを知ったきっかけも、惹かれた理由も、人それぞれ。\n\n数字や製品の話から少し離れて、Palantirと出会った人たちのストーリーをどうぞ。",
+    ctaLabel: "STORIES",
+    ctaHref: "/stories",
+    initialRotation: baseRotation,
+    innerRotation: innerRotation + 4,
+    cardImage: "/assets/paradog/top/stories-guide.png",
   },
 ];
 

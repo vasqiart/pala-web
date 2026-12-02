@@ -79,6 +79,7 @@ export default function RotatingCard({
   const paragraphs = description.split(/\n\n+/);
   const isAboutLinksCard = id === "links" && Array.isArray(links) && links.length > 0;
   const isCompanyLongform = id.startsWith("company-");
+  const isEditorialCard = ["research", "articles", "stories"].includes(id);
   const longformContentId = `${id}-description`;
 
   const renderParagraph = (paragraph: string) => {
@@ -148,7 +149,30 @@ export default function RotatingCard({
           boxShadow: "0 8px 40px rgba(0,0,0,0.08), 0 0 0 1px rgba(0,0,0,0.04)",
         }}
       >
-        {cardDecorImage ? (
+        {isEditorialCard && cardImage ? (
+          <div className="grid grid-cols-[minmax(0,1fr)_88px] items-center sm:grid-cols-[minmax(0,1fr)_140px] md:grid-cols-[minmax(0,1fr)_240px]">
+            <FeatureCardShell
+              title={title}
+              subtitle={subtitle}
+              ctaLabel={ctaLabel}
+              ctaHref={ctaHref}
+              className="min-w-0"
+              compact
+            >
+              <div className="pt-2">{defaultDescriptionContent}</div>
+            </FeatureCardShell>
+            <div className="pointer-events-none pr-3 sm:pr-5 md:pr-8" aria-hidden>
+              <Image
+                src={cardImage}
+                alt=""
+                width={1280}
+                height={1280}
+                sizes="(min-width: 768px) 208px, (min-width: 640px) 120px, 76px"
+                className="h-auto w-full object-contain"
+              />
+            </div>
+          </div>
+        ) : cardDecorImage ? (
           <div className="relative h-full w-full">
             <div
               className={`flex h-full gap-4 ${cardImage ? "flex-col md:flex-row md:items-end" : ""} ${isAboutLinksCard ? "h-full" : ""}`}

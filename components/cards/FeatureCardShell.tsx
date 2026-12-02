@@ -12,6 +12,7 @@ type Props = {
   className?: string;
   bodyClassName?: string;
   footerTrailing?: ReactNode;
+  compact?: boolean;
 };
 
 const SUMMARY_GAP = "clamp(4px, 0.7vh, 10px)";
@@ -25,10 +26,11 @@ export default function FeatureCardShell({
   className = "",
   bodyClassName = "",
   footerTrailing,
+  compact = false,
 }: Props) {
   return (
     <div
-      className={`flex h-full flex-col px-[clamp(12px,2vw,28px)] py-[clamp(10px,1.8vh,22px)] ${className}`}
+      className={`flex ${compact ? "h-auto" : "h-full"} flex-col px-[clamp(12px,2vw,28px)] py-[clamp(10px,1.8vh,22px)] ${className}`}
       style={{ ["--summary-gap"]: SUMMARY_GAP } as React.CSSProperties}
     >
       <header className="shrink-0">
@@ -41,7 +43,7 @@ export default function FeatureCardShell({
       </header>
 
       <div
-        className={`min-h-0 flex-1 overflow-hidden ${bodyClassName}`}
+        className={`min-h-0 ${compact ? "flex-none" : "flex-1"} overflow-hidden ${bodyClassName}`}
       >
         {children}
       </div>
