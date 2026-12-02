@@ -128,7 +128,7 @@ export const TOP_SECTIONS: PageSections = [
     id: "stories",
     title: "STORIES",
     subtitle: "People & Palantir",
-    description: "Palantirを知ったきっかけも、惹かれた理由も、人それぞれ。\n\n数字や製品の話から少し離れて、Palantirと出会った人たちのストーリーをどうぞ。",
+    description: "Palantirを知ったきっかけも、惹かれた理由も、人それぞれ。\n\n数字や製品から少し離れて、Palantirと出会った人たちの物語をどうぞ。",
     ctaLabel: "STORIES",
     ctaHref: "/stories",
     initialRotation: baseRotation,
