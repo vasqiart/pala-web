@@ -30,6 +30,529 @@ export type ResearchMaterial = {
 
 export const RESEARCH_MATERIALS: ResearchMaterial[] = [
   {
+    "slug": "2026-12-02-sustainment-contested-logistics",
+    "date": "2026-12-02",
+    "displayDate": "2026.12.02",
+    "title": "サプライチェーンをキルチェーンにつなぐ",
+    "summary": "継戦支援・兵站をデータでつなぐPalantirのソリューション",
+    "categories": [
+      "TECHNOLOGY",
+      "STRATEGY"
+    ],
+    "images": [
+      {
+        "src": "/research/2026-12-02-sustainment-contested-logistics/01.jpg",
+        "width": 1179,
+        "height": 1457,
+        "alt": "継戦支援・兵站ソリューションの全体像"
+      },
+      {
+        "src": "/research/2026-12-02-sustainment-contested-logistics/02.jpg",
+        "width": 1179,
+        "height": 1465,
+        "alt": "継戦能力を支える4つの役割"
+      },
+      {
+        "src": "/research/2026-12-02-sustainment-contested-logistics/03.jpg",
+        "width": 1179,
+        "height": 1459,
+        "alt": "既存システムをつなぐ技術的アプローチ"
+      },
+      {
+        "src": "/research/2026-12-02-sustainment-contested-logistics/04.jpg",
+        "width": 1179,
+        "height": 1454,
+        "alt": "実績ある防衛向けプラットフォーム"
+      }
+    ]
+  },
+  {
+    "slug": "2026-12-02-ai-sovereignty-alpha-risks",
+    "date": "2026-12-02",
+    "displayDate": "2026.12.02",
+    "title": "AI主権とは？外部AIのリスクと確認事項",
+    "summary": "2026年7月27日のPalantir Blogを4枚で整理",
+    "categories": [
+      "TECHNOLOGY",
+      "STRATEGY"
+    ],
+    "images": [
+      {
+        "src": "/research/2026-12-02-ai-sovereignty-alpha-risks/01.jpg",
+        "width": 1179,
+        "height": 1459,
+        "alt": "AI主権と自社の強みを守る考え方"
+      },
+      {
+        "src": "/research/2026-12-02-ai-sovereignty-alpha-risks/02.jpg",
+        "width": 1179,
+        "height": 1460,
+        "alt": "外部AIを利用するときの4つのリスク"
+      },
+      {
+        "src": "/research/2026-12-02-ai-sovereignty-alpha-risks/03.jpg",
+        "width": 1179,
+        "height": 1457,
+        "alt": "Zero Data Retentionでも確認が必要な点"
+      },
+      {
+        "src": "/research/2026-12-02-ai-sovereignty-alpha-risks/04.jpg",
+        "width": 1179,
+        "height": 1457,
+        "alt": "AI主権を守るための基本チェック"
+      }
+    ]
+  },
+  {
+    "slug": "2026-12-02-stock-history-record-high",
+    "date": "2026-12-02",
+    "displayDate": "2026.12.02",
+    "title": "史上最高値更新とPalantirの歩み",
+    "summary": "2026年10月9日の終値209.05ドルまでの歴史を振り返る",
+    "categories": [
+      "FINANCIALS"
+    ],
+    "images": [
+      {
+        "src": "/research/2026-12-02-stock-history-record-high/01.png",
+        "width": 1122,
+        "height": 1402,
+        "alt": "2026年10月9日の史上最高値更新"
+      },
+      {
+        "src": "/research/2026-12-02-stock-history-record-high/02.png",
+        "width": 1122,
+        "height": 1402,
+        "alt": "創業からNYSE上場までの歩み"
+      },
+      {
+        "src": "/research/2026-12-02-stock-history-record-high/03.png",
+        "width": 1122,
+        "height": 1402,
+        "alt": "株価下落からAIPと黒字化による転換へ"
+      },
+      {
+        "src": "/research/2026-12-02-stock-history-record-high/04.png",
+        "width": 1122,
+        "height": 1402,
+        "alt": "指数採用と業績成長による再評価"
+      }
+    ]
+  },
+  {
+    "slug": "2026-12-02-ondas-regna-ai",
+    "date": "2026-12-02",
+    "displayDate": "2026.12.02",
+    "title": "OndasがRegna AI設立を発表",
+    "summary": "ソブリンAIを動かす運用基盤としてのPalantirの役割",
+    "categories": [
+      "STRATEGY",
+      "TECHNOLOGY"
+    ],
+    "images": [
+      {
+        "src": "/research/2026-12-02-ondas-regna-ai/01.jpg",
+        "width": 1600,
+        "height": 2000,
+        "alt": "OndasによるRegna AI設立の発表"
+      },
+      {
+        "src": "/research/2026-12-02-ondas-regna-ai/02.jpg",
+        "width": 1600,
+        "height": 2000,
+        "alt": "Regna AIのソブリンAI構想"
+      },
+      {
+        "src": "/research/2026-12-02-ondas-regna-ai/03.jpg",
+        "width": 1600,
+        "height": 2000,
+        "alt": "Palantirが担うAIP・Foundry・ApolloとFDE"
+      },
+      {
+        "src": "/research/2026-12-02-ondas-regna-ai/04.jpg",
+        "width": 1600,
+        "height": 2000,
+        "alt": "投資家が見る導入実績と顧客拡大の論点"
+      }
+    ]
+  },
+  {
+    "slug": "2026-12-02-mopac-settlement",
+    "date": "2026-12-02",
+    "displayDate": "2026.12.02",
+    "title": "PalantirとMOPACが和解",
+    "summary": "ロンドン警視庁向け契約をめぐる訴訟と調達上の論点",
+    "categories": [
+      "STRATEGY"
+    ],
+    "images": [
+      {
+        "src": "/research/2026-12-02-mopac-settlement/01.jpg",
+        "width": 1179,
+        "height": 1459,
+        "alt": "MOPACとの和解とUOA契約の概要"
+      },
+      {
+        "src": "/research/2026-12-02-mopac-settlement/02.jpg",
+        "width": 1179,
+        "height": 1457,
+        "alt": "共同声明が説明する調達上の争点"
+      },
+      {
+        "src": "/research/2026-12-02-mopac-settlement/03.jpg",
+        "width": 1179,
+        "height": 1462,
+        "alt": "和解後の入札と再調達の扱い"
+      },
+      {
+        "src": "/research/2026-12-02-mopac-settlement/04.jpg",
+        "width": 1179,
+        "height": 1459,
+        "alt": "和解が将来の受注機会に持つ意味"
+      }
+    ]
+  },
+  {
+    "slug": "2026-12-02-customers-bank-ai-onboarding",
+    "date": "2026-12-02",
+    "displayDate": "2026.12.02",
+    "title": "Customers Bank × Palantir、口座開設を再設計",
+    "summary": "FoundryとAIPで銀行の顧客体験をAIネイティブへ",
+    "categories": [
+      "STRATEGY",
+      "TECHNOLOGY"
+    ],
+    "images": [
+      {
+        "src": "/research/2026-12-02-customers-bank-ai-onboarding/01.png",
+        "width": 1122,
+        "height": 1402,
+        "alt": "Customers Bankとの銀行AIネイティブ化の協業"
+      },
+      {
+        "src": "/research/2026-12-02-customers-bank-ai-onboarding/02.png",
+        "width": 1122,
+        "height": 1402,
+        "alt": "口座開設体験を強化する背景"
+      },
+      {
+        "src": "/research/2026-12-02-customers-bank-ai-onboarding/03.png",
+        "width": 1122,
+        "height": 1402,
+        "alt": "AIと自動化を組み込む口座開設の仕組み"
+      },
+      {
+        "src": "/research/2026-12-02-customers-bank-ai-onboarding/04.png",
+        "width": 1122,
+        "height": 1402,
+        "alt": "銀行業務の再設計で目指す姿"
+      }
+    ]
+  },
+  {
+    "slug": "2026-12-02-marine-corps-maven-expansion",
+    "date": "2026-12-02",
+    "displayDate": "2026.12.02",
+    "title": "米海兵隊、Mavenを全組織へ拡大",
+    "summary": "共通基盤化とODINによる日常業務への定着を整理",
+    "categories": [
+      "TECHNOLOGY",
+      "STRATEGY"
+    ],
+    "images": [
+      {
+        "src": "/research/2026-12-02-marine-corps-maven-expansion/01.png",
+        "width": 1122,
+        "height": 1402,
+        "alt": "米海兵隊におけるMavenの利用範囲拡大"
+      },
+      {
+        "src": "/research/2026-12-02-marine-corps-maven-expansion/02.png",
+        "width": 1122,
+        "height": 1402,
+        "alt": "Maven Smart Systemの機能と役割"
+      },
+      {
+        "src": "/research/2026-12-02-marine-corps-maven-expansion/03.png",
+        "width": 1122,
+        "height": 1402,
+        "alt": "ODINによる日常の運用報告業務への活用"
+      },
+      {
+        "src": "/research/2026-12-02-marine-corps-maven-expansion/04.png",
+        "width": 1122,
+        "height": 1402,
+        "alt": "標準基盤化の意味と誤解しやすい点"
+      }
+    ]
+  },
+  {
+    "slug": "2026-12-02-sovereign-ai-customer-results",
+    "date": "2026-12-02",
+    "displayDate": "2026.12.02",
+    "title": "PalantirがソブリンAIの導入成果を公開",
+    "summary": "防衛・建設・医療で進む業務専用AIの事例",
+    "categories": [
+      "TECHNOLOGY",
+      "STRATEGY"
+    ],
+    "images": [
+      {
+        "src": "/research/2026-12-02-sovereign-ai-customer-results/01.jpg",
+        "width": 1179,
+        "height": 1465,
+        "alt": "2026年10月21日発表のソブリンAI導入成果"
+      },
+      {
+        "src": "/research/2026-12-02-sovereign-ai-customer-results/02.jpg",
+        "width": 1179,
+        "height": 1460,
+        "alt": "L3Harrisの統合基盤と専用AIの成果"
+      },
+      {
+        "src": "/research/2026-12-02-sovereign-ai-customer-results/03.jpg",
+        "width": 1179,
+        "height": 1459,
+        "alt": "McCarthyの建設ノウハウを使うAI"
+      },
+      {
+        "src": "/research/2026-12-02-sovereign-ai-customer-results/04.jpg",
+        "width": 1179,
+        "height": 1466,
+        "alt": "Tampa General HospitalのAI管理モデル改善"
+      }
+    ]
+  },
+  {
+    "slug": "2026-12-02-q3-2026-earnings-preview",
+    "date": "2026-12-02",
+    "displayDate": "2026.12.02",
+    "title": "Palantir Q3 2026決算プレビュー",
+    "summary": "発表前に示された日程、前期実績、会社見通しと注目点",
+    "categories": [
+      "FINANCIALS"
+    ],
+    "images": [
+      {
+        "src": "/research/2026-12-02-q3-2026-earnings-preview/01.jpg",
+        "width": 1600,
+        "height": 2000,
+        "alt": "Q3 2026決算発表の日程と焦点"
+      },
+      {
+        "src": "/research/2026-12-02-q3-2026-earnings-preview/02.jpg",
+        "width": 1600,
+        "height": 2000,
+        "alt": "Q2 2026の主要な実績"
+      },
+      {
+        "src": "/research/2026-12-02-q3-2026-earnings-preview/03.jpg",
+        "width": 1600,
+        "height": 2000,
+        "alt": "発表前のQ3 2026会社ガイダンス"
+      },
+      {
+        "src": "/research/2026-12-02-q3-2026-earnings-preview/04.jpg",
+        "width": 1600,
+        "height": 2000,
+        "alt": "決算で確認すべき3つのポイント"
+      }
+    ]
+  },
+  {
+    "slug": "2026-12-02-rosenblatt-rbc-price-targets",
+    "date": "2026-12-02",
+    "displayDate": "2026.12.02",
+    "title": "目標株価が真っ二つ、RosenblattとRBCの見方",
+    "summary": "10月27〜28日のアナリスト評価と論点を比較",
+    "categories": [
+      "FINANCIALS"
+    ],
+    "images": [
+      {
+        "src": "/research/2026-12-02-rosenblatt-rbc-price-targets/01.jpg",
+        "width": 1179,
+        "height": 1462,
+        "alt": "RosenblattとRBCの目標株価の比較"
+      },
+      {
+        "src": "/research/2026-12-02-rosenblatt-rbc-price-targets/02.jpg",
+        "width": 1179,
+        "height": 1454,
+        "alt": "Rosenblattの強気シナリオ"
+      },
+      {
+        "src": "/research/2026-12-02-rosenblatt-rbc-price-targets/03.jpg",
+        "width": 1179,
+        "height": 1452,
+        "alt": "RBC Capitalの慎重な見通し"
+      },
+      {
+        "src": "/research/2026-12-02-rosenblatt-rbc-price-targets/04.jpg",
+        "width": 1179,
+        "height": 1454,
+        "alt": "成長の持続性と株価評価をめぐる論点"
+      }
+    ]
+  },
+  {
+    "slug": "2026-12-02-class-f-voting-rights",
+    "date": "2026-12-02",
+    "displayDate": "2026.12.02",
+    "title": "PalantirのClass Fとは？",
+    "summary": "創業者の議決権を支える仕組みと株式保有との違い",
+    "categories": [
+      "FINANCIALS",
+      "STRATEGY"
+    ],
+    "images": [
+      {
+        "src": "/research/2026-12-02-class-f-voting-rights/01.png",
+        "width": 1122,
+        "height": 1402,
+        "alt": "Class A・B・Fの違いと可変議決権"
+      },
+      {
+        "src": "/research/2026-12-02-class-f-voting-rights/02.png",
+        "width": 1122,
+        "height": 1402,
+        "alt": "Class Fの持株比率と議決権の比較"
+      },
+      {
+        "src": "/research/2026-12-02-class-f-voting-rights/03.png",
+        "width": 1122,
+        "height": 1402,
+        "alt": "Founder Voting Trustと創業者の意思決定"
+      },
+      {
+        "src": "/research/2026-12-02-class-f-voting-rights/04.png",
+        "width": 1122,
+        "height": 1402,
+        "alt": "Ownership ThresholdとClass Fの役割"
+      }
+    ]
+  },
+  {
+    "slug": "2026-12-02-thiel-share-purchase-plan",
+    "date": "2026-12-02",
+    "displayDate": "2026.12.02",
+    "title": "Thiel関連会社が最大400万株の購入計画",
+    "summary": "条件付きの取引計画と、取得実績を確認するための視点",
+    "categories": [
+      "FINANCIALS"
+    ],
+    "images": [
+      {
+        "src": "/research/2026-12-02-thiel-share-purchase-plan/01.png",
+        "width": 1122,
+        "height": 1402,
+        "alt": "Thiel関連会社の最大400万株の購入計画"
+      },
+      {
+        "src": "/research/2026-12-02-thiel-share-purchase-plan/02.png",
+        "width": 1122,
+        "height": 1402,
+        "alt": "Rule 10b5-1に基づく条件付き取引計画"
+      },
+      {
+        "src": "/research/2026-12-02-thiel-share-purchase-plan/03.png",
+        "width": 1122,
+        "height": 1402,
+        "alt": "計画と取得実績を区別して確認するポイント"
+      }
+    ]
+  },
+  {
+    "slug": "2026-11-02-q3-2026-results-highlights",
+    "date": "2026-11-02",
+    "displayDate": "2026.11.02",
+    "title": "売上ほぼ2倍、Palantir Q3 2026決算ハイライト",
+    "summary": "売上成長、米国事業、顧客拡大と利益・キャッシュ創出力",
+    "categories": [
+      "FINANCIALS"
+    ],
+    "images": [
+      {
+        "src": "/research/2026-11-02-q3-2026-results-highlights/01.png",
+        "width": 1122,
+        "height": 1402,
+        "alt": "Q3 2026の売上高と米国事業の成長"
+      },
+      {
+        "src": "/research/2026-11-02-q3-2026-results-highlights/02.png",
+        "width": 1122,
+        "height": 1402,
+        "alt": "米国民間企業向け売上高と政府向け売上高"
+      },
+      {
+        "src": "/research/2026-11-02-q3-2026-results-highlights/03.png",
+        "width": 1122,
+        "height": 1402,
+        "alt": "既存顧客の売上継続率と大型契約"
+      },
+      {
+        "src": "/research/2026-11-02-q3-2026-results-highlights/04.png",
+        "width": 1122,
+        "height": 1402,
+        "alt": "利益率・フリーキャッシュフローとRule of 40"
+      }
+    ]
+  },
+  {
+    "slug": "2026-11-02-q3-2026-liabilities-cash",
+    "date": "2026-11-02",
+    "displayDate": "2026.11.02",
+    "title": "負債があっても、借金はゼロ",
+    "summary": "Q3 2026の契約負債と、それを支える資金の厚み",
+    "categories": [
+      "FINANCIALS"
+    ],
+    "images": [
+      {
+        "src": "/research/2026-11-02-q3-2026-liabilities-cash/01.jpg",
+        "width": 1179,
+        "height": 1463,
+        "alt": "2026年9月30日時点の借入残高と総負債"
+      },
+      {
+        "src": "/research/2026-11-02-q3-2026-liabilities-cash/02.jpg",
+        "width": 1179,
+        "height": 1463,
+        "alt": "顧客契約に伴う負債とその他の内訳"
+      },
+      {
+        "src": "/research/2026-11-02-q3-2026-liabilities-cash/03.jpg",
+        "width": 1179,
+        "height": 1463,
+        "alt": "契約負債がサービス提供に応じて解消する仕組み"
+      },
+      {
+        "src": "/research/2026-11-02-q3-2026-liabilities-cash/04.jpg",
+        "width": 1179,
+        "height": 1463,
+        "alt": "総負債を上回る資金と未使用融資枠"
+      }
+    ]
+  },
+  {
+    "slug": "2026-10-12-q3-2026-earnings-date",
+    "date": "2026-10-12",
+    "displayDate": "2026.10.12",
+    "title": "Palantir、Q3 2026決算日を発表",
+    "summary": "11月2日の決算発表と説明会の予定を整理した告知資料",
+    "categories": [
+      "FINANCIALS"
+    ],
+    "images": [
+      {
+        "src": "/research/2026-10-12-q3-2026-earnings-date/01.png",
+        "width": 1122,
+        "height": 1402,
+        "alt": "2026年第3四半期の決算発表日と説明会の案内"
+      }
+    ]
+  },
+  {
     "slug": "2026-10-09-map-tile-internationalization",
     "date": "2026-10-09",
     "displayDate": "2026.10.09",
@@ -444,6 +967,42 @@ export const RESEARCH_MATERIALS: ResearchMaterial[] = [
         alt: "Q2 2026 圧倒的なキャッシュ創出力と盤石な財務基盤",
       },
     ],
+  },
+  {
+    "slug": "2026-08-03-q2-2026-liabilities-cash",
+    "date": "2026-08-03",
+    "displayDate": "2026.08.03",
+    "title": "負債と借金を一言で言うと？Q2 2026",
+    "summary": "借入金ゼロ、契約負債と手元資金の内訳を整理",
+    "categories": [
+      "FINANCIALS"
+    ],
+    "images": [
+      {
+        "src": "/research/2026-08-03-q2-2026-liabilities-cash/01.png",
+        "width": 1122,
+        "height": 1402,
+        "alt": "Q2 2026の借入金・総負債・現金の概要"
+      },
+      {
+        "src": "/research/2026-08-03-q2-2026-liabilities-cash/02.png",
+        "width": 1122,
+        "height": 1402,
+        "alt": "契約負債を中心とする負債の内訳"
+      },
+      {
+        "src": "/research/2026-08-03-q2-2026-liabilities-cash/03.png",
+        "width": 1122,
+        "height": 1402,
+        "alt": "現金・有価証券と財務安全性"
+      },
+      {
+        "src": "/research/2026-08-03-q2-2026-liabilities-cash/04.png",
+        "width": 1122,
+        "height": 1402,
+        "alt": "売上・利益・キャッシュ創出力の同時成長"
+      }
+    ]
   },
   {
     slug: "2026-07-29-quarterly-net-income",
