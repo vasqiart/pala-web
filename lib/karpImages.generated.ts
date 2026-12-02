@@ -1,5 +1,8 @@
 /** KARP ギャラリー画像リスト。新規追加分は連番を維持したまま表示順の先頭へ置く。 */
 export const KARP_IMAGES = [
+  { id: "59", src: "/karp/karp-059.jpg", alt: "星柄の背景の前に立つ、スーツと眼鏡姿のAlex Karp" },
+  { id: "60", src: "/karp/karp-060.jpg", alt: "テレビ番組のセットで正面を向いて座るAlex Karp" },
+  { id: "61", src: "/karp/karp-061.jpg", alt: "室内の窓辺に立つAlex Karp" },
   { id: "55", src: "/karp/karp-055.webp", alt: "紫色のセーター姿で眼鏡を直すAlex Karp" },
   { id: "56", src: "/karp/karp-056.webp", alt: "青いジャケットと帽子姿でVサインをするAlex Karp" },
   { id: "57", src: "/karp/karp-057.jpg", alt: "テレビ番組のセットで着席し、横を向くAlex Karp" },
