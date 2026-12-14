@@ -15,6 +15,7 @@ const NAV_ITEMS = [
   { href: "/research", label: "RESEARCH" },
   { href: "/articles", label: "ARTICLES" },
   { href: "/stories", label: "STORIES" },
+  { href: "/contact", label: "CONTACT" },
 ] as const;
 
 export default function Header() {

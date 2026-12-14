@@ -310,6 +310,16 @@ $9でPalantirにオールインした時からは株価も知名度も上がり�
     innerRotation: innerRotation + 2,
   },
   {
+    id: "about-contact",
+    title: "Work with me",
+    subtitle: "お仕事のご相談",
+    description: "お仕事のご依頼やコラボレーションのご相談はこちらへ。\n\n対応内容と連絡先は、CONTACTページにまとめています。",
+    ctaLabel: "CONTACT",
+    ctaHref: "/contact",
+    initialRotation: baseRotation,
+    innerRotation,
+  },
+  {
     id: "links",
     title: "Links",
     subtitle: "Where to go next",
