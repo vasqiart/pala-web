@@ -94,7 +94,7 @@ export default function ParadogCluster() {
             style={{
               left: layout.x,
               top: layout.y,
-              transform: `translate(-50%, -50%) scale(${layout.scale}) rotate(${layout.rotate}deg)`,
+              transform: `translate(-50%, -50%) scale(${layout.scale})`,
               zIndex: layout.zIndex,
               width: sizeClass,
               height: sizeClass,

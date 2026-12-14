@@ -36,7 +36,7 @@ export default function ResearchGallery({ materials }: Props) {
     <>
       <main className="relative min-h-screen w-full bg-[#fafafa] pt-16">
         <PageHeading title="RESEARCH" subtitle="Original Research" />
-        <div className="mx-auto flex w-full max-w-[1680px] min-w-0 flex-col items-start md:flex-row">
+        <div className="page-card-content mx-auto flex w-full max-w-[1680px] min-w-0 flex-col items-start md:flex-row">
           <aside className="w-full shrink-0 px-5 pb-3 md:sticky md:top-16 md:w-72 md:px-6">
             <div
               className="mt-5 flex flex-wrap gap-2"
@@ -61,8 +61,8 @@ export default function ResearchGallery({ materials }: Props) {
             </div>
           </aside>
 
-          <section className="min-w-0 flex-1 px-4 pb-16 pt-4 sm:px-6 md:pt-9 lg:px-8">
-            <div className="grid grid-cols-1 items-center gap-6 sm:grid-cols-2 xl:grid-cols-3">
+          <section className="min-w-0 flex-1 px-4 pb-16 sm:px-6 lg:px-8">
+            <div className="page-card-grid grid grid-cols-1 items-center gap-6 sm:grid-cols-2 xl:grid-cols-3">
               {filteredMaterials.map((material, index) => {
                 const cover = material.images[0];
                 const pageCount = material.images.length;

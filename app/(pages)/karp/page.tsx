@@ -28,7 +28,7 @@ export default function KarpPage() {
   return (
     <main className="relative min-h-screen w-full pt-16" style={{ zIndex: 10 }}>
       <PageHeading title="ALEX KARP" subtitle="Photo Gallery" />
-      <div className="flex min-w-0 flex-col items-start md:flex-row">
+      <div className="page-card-content flex min-w-0 flex-col items-start md:flex-row">
         <div
           data-background-avoid
           className="w-full px-4 pb-2 md:w-72 md:shrink-0 md:px-6 md:pb-6"

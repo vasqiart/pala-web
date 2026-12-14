@@ -8,7 +8,6 @@ import {
   type EarningsQuarter,
   type FinancialHighlight,
 } from "@/lib/earnings";
-import { gsap } from "@/lib/gsap";
 import type { SectionItem } from "@/lib/sections";
 
 type Props = SectionItem;
@@ -265,10 +264,7 @@ export default function EarningsSummaryCard({
   id,
   ctaLabel,
   ctaHref,
-  initialRotation,
-  innerRotation,
 }: Props) {
-  const wrapperRef = useRef<HTMLDivElement>(null);
   const innerRef = useRef<HTMLDivElement>(null);
   const [isMdOrLarger, setIsMdOrLarger] = useState(true);
   const [expanded, setExpanded] = useState(false);
@@ -311,62 +307,10 @@ export default function EarningsSummaryCard({
     }
   }, [expanded, isMdOrLarger]);
 
-  useEffect(() => {
-    if (!wrapperRef.current || !innerRef.current) return;
-
-    const ctx = gsap.context(() => {
-      const mobileInitialRotation = isArchive
-        ? Math.sign(initialRotation) * 4
-        : initialRotation;
-      const mobileInnerRotation = isArchive
-        ? Math.sign(innerRotation) * 3
-        : innerRotation;
-
-      gsap.fromTo(
-        wrapperRef.current,
-        {
-          rotation:
-            id === "earnings-snapshot"
-              ? 0
-              : isMdOrLarger
-                ? initialRotation
-                : mobileInitialRotation,
-        },
-        {
-          rotation: 0,
-          ease: "power2.out",
-          scrollTrigger: {
-            trigger: wrapperRef.current,
-            start: "top 85%",
-            end: "center center",
-            scrub: 1,
-          },
-        }
-      );
-
-      gsap.fromTo(
-        innerRef.current,
-        { rotation: 0 },
-        {
-          rotation: isMdOrLarger ? innerRotation : mobileInnerRotation,
-          ease: "power2.out",
-          scrollTrigger: {
-            trigger: wrapperRef.current,
-            start: "top 85%",
-            end: "center center",
-            scrub: 1,
-          },
-        }
-      );
-    });
-
-    return () => ctx.revert();
-  }, [id, initialRotation, innerRotation, isArchive, isMdOrLarger]);
 
   return (
     <div
-      ref={wrapperRef}
-      className={`${isContentSizedGuidance ? "h-auto" : "h-full"} will-change-transform`}
+      className={`${isContentSizedGuidance ? "h-auto" : "h-full"}`}
     >
       <div
         ref={innerRef}
@@ -374,7 +318,6 @@ export default function EarningsSummaryCard({
           !isArchive && !isMdOrLarger && expanded ? "overflow-visible" : "overflow-hidden"
         }`}
         style={{
-          transformOrigin: "center center",
           boxShadow: "0 8px 40px rgba(0,0,0,0.08), 0 0 0 1px rgba(0,0,0,0.04)",
         }}
       >

@@ -1,7 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
-import { gsap } from "@/lib/gsap";
+import { useEffect, useState } from "react";
 import type { SectionItem } from "@/lib/sections";
 import type { FundamentalsResponse } from "@/app/api/fundamentals/route";
 import type { ValuationHistoryResponse } from "@/app/api/valuation-history/route";
@@ -24,11 +23,7 @@ export default function ValuationCard({
   subtitle,
   ctaLabel,
   ctaHref,
-  initialRotation,
-  innerRotation,
 }: Props) {
-  const wrapperRef = useRef<HTMLDivElement>(null);
-  const innerRef = useRef<HTMLDivElement>(null);
   const [fund, setFund] = useState<FundamentalsResponse | null>(null);
   const [history, setHistory] = useState<ValuationHistoryResponse | null>(null);
   const [loading, setLoading] = useState(true);
@@ -53,40 +48,6 @@ export default function ValuationCard({
     return () => { cancelled = true; };
   }, []);
 
-  useEffect(() => {
-    if (typeof window === "undefined" || !wrapperRef.current || !innerRef.current) return;
-    const ctx = gsap.context(() => {
-      gsap.fromTo(
-        wrapperRef.current,
-        { rotation: initialRotation },
-        {
-          rotation: 0,
-          ease: "power2.out",
-          scrollTrigger: {
-            trigger: wrapperRef.current,
-            start: "top 85%",
-            end: "center center",
-            scrub: 1,
-          },
-        }
-      );
-      gsap.fromTo(
-        innerRef.current,
-        { rotation: 0 },
-        {
-          rotation: innerRotation,
-          ease: "power2.out",
-          scrollTrigger: {
-            trigger: wrapperRef.current,
-            start: "top 85%",
-            end: "center center",
-            scrub: 1,
-          },
-        }
-      );
-    });
-    return () => ctx.revert();
-  }, [initialRotation, innerRotation]);
 
   const marketCap =
     fund && fund.price > 0 && fund.sharesDiluted > 0 ? fund.price * fund.sharesDiluted : null;
@@ -140,16 +101,10 @@ export default function ValuationCard({
   };
 
   return (
-    <div
-      ref={wrapperRef}
-      className="will-change-transform"
-      style={{ transform: `rotate(${initialRotation}deg)`, transformOrigin: "center center" }}
-    >
+    <div>
       <div
-        ref={innerRef}
         className="h-full w-full min-w-0 overflow-hidden rounded-[2rem] bg-white/95 md:min-w-[640px]"
         style={{
-          transformOrigin: "center center",
           boxShadow: "0 8px 40px rgba(0,0,0,0.08), 0 0 0 1px rgba(0,0,0,0.04)",
         }}
       >

@@ -1,8 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { useEffect, useRef, useState } from "react";
-import { gsap } from "@/lib/gsap";
+import { useState } from "react";
 import type { SectionItem } from "@/lib/sections";
 import FeatureCardShell from "@/components/cards/FeatureCardShell";
 import MobileButtonDogIcon from "@/components/MobileButtonDogIcon";
@@ -28,53 +27,13 @@ export default function RotatingCard({
   description,
   ctaLabel,
   ctaHref,
-  initialRotation,
-  innerRotation,
   links,
   cardImage,
   cardDecorImage,
   inlineImage,
 }: Props) {
-  const wrapperRef = useRef<HTMLDivElement>(null);
-  const innerRef = useRef<HTMLDivElement>(null);
   const [isMobileExpanded, setIsMobileExpanded] = useState(false);
 
-  useEffect(() => {
-    if (typeof window === "undefined" || !wrapperRef.current || !innerRef.current) return;
-
-    const ctx = gsap.context(() => {
-      gsap.fromTo(
-        wrapperRef.current,
-        { rotation: initialRotation },
-        {
-          rotation: 0,
-          ease: "power2.out",
-          scrollTrigger: {
-            trigger: wrapperRef.current,
-            start: "top 85%",
-            end: "center center",
-            scrub: 1,
-          },
-        }
-      );
-      gsap.fromTo(
-        innerRef.current,
-        { rotation: 0 },
-        {
-          rotation: innerRotation,
-          ease: "power2.out",
-          scrollTrigger: {
-            trigger: wrapperRef.current,
-            start: "top 85%",
-            end: "center center",
-            scrub: 1,
-          },
-        }
-      );
-    });
-
-    return () => ctx.revert();
-  }, [initialRotation, innerRotation]);
 
   const paragraphs = description.split(/\n\n+/);
   const isAboutLinksCard = id === "links" && Array.isArray(links) && links.length > 0;
@@ -133,19 +92,10 @@ export default function RotatingCard({
   );
 
   return (
-    <div
-      ref={wrapperRef}
-      className="will-change-transform"
-      style={{
-        transform: `rotate(${initialRotation}deg)`,
-        transformOrigin: "center center",
-      }}
-    >
+    <div>
       <div
-        ref={innerRef}
         className="h-full w-full overflow-hidden rounded-[2rem] bg-white/95 shadow-[0_8px_40px_rgba(0,0,0,0.08)]"
         style={{
-          transformOrigin: "center center",
           boxShadow: "0 8px 40px rgba(0,0,0,0.08), 0 0 0 1px rgba(0,0,0,0.04)",
         }}
       >

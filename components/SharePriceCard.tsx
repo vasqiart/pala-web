@@ -1,7 +1,5 @@
 "use client";
 
-import { useEffect, useRef } from "react";
-import { gsap } from "@/lib/gsap";
 import type { SectionItem } from "@/lib/sections";
 import FeatureCardShell from "@/components/cards/FeatureCardShell";
 import TVSingleQuote from "@/components/TVSingleQuote";
@@ -14,58 +12,14 @@ export default function SharePriceCard({
   subtitle,
   ctaLabel,
   ctaHref,
-  initialRotation,
-  innerRotation,
 }: Props) {
-  const wrapperRef = useRef<HTMLDivElement>(null);
-  const innerRef = useRef<HTMLDivElement>(null);
 
-  useEffect(() => {
-    if (typeof window === "undefined" || !wrapperRef.current || !innerRef.current) return;
-    const ctx = gsap.context(() => {
-      gsap.fromTo(
-        wrapperRef.current,
-        { rotation: initialRotation },
-        {
-          rotation: 0,
-          ease: "power2.out",
-          scrollTrigger: {
-            trigger: wrapperRef.current,
-            start: "top 85%",
-            end: "center center",
-            scrub: 1,
-          },
-        }
-      );
-      gsap.fromTo(
-        innerRef.current,
-        { rotation: 0 },
-        {
-          rotation: innerRotation,
-          ease: "power2.out",
-          scrollTrigger: {
-            trigger: wrapperRef.current,
-            start: "top 85%",
-            end: "center center",
-            scrub: 1,
-          },
-        }
-      );
-    });
-    return () => ctx.revert();
-  }, [initialRotation, innerRotation]);
 
   return (
-    <div
-      ref={wrapperRef}
-      className="will-change-transform"
-      style={{ transform: `rotate(${initialRotation}deg)`, transformOrigin: "center center" }}
-    >
+    <div>
       <div
-        ref={innerRef}
         className="h-full w-full min-w-0 overflow-hidden rounded-[2rem] bg-white/95 md:min-w-[640px]"
         style={{
-          transformOrigin: "center center",
           boxShadow: "0 8px 40px rgba(0,0,0,0.08), 0 0 0 1px rgba(0,0,0,0.04)",
         }}
       >

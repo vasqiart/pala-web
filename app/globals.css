@@ -3,6 +3,8 @@
 :root {
   --background: #fafafa;
   --foreground: #1a1a1a;
+  --page-card-start: 48px;
+  --page-card-gap: 48px;
 }
 
 @theme inline {
@@ -15,4 +17,30 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: var(--font-rounded), var(--font-kosugi), sans-serif;
+}
+
+/* PageHeading includes 24px of bottom padding. */
+.page-card-content {
+  padding-top: calc(var(--page-card-start) - 24px);
+}
+
+.page-card-offset {
+  margin-top: calc(var(--page-card-start) - 24px);
+}
+
+.page-card-stack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--page-card-gap);
+}
+
+.page-card-grid {
+  row-gap: var(--page-card-gap);
+}
+
+@media (min-width: 768px) {
+  :root {
+    --page-card-start: 96px;
+    --page-card-gap: 80px;
+  }
 }
